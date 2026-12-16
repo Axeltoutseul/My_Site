@@ -1,0 +1,7 @@
+.footer {
+  max-width: var(--page);
+  margin-inline: auto;
+  padding: 2rem var(--gutter) 3rem;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}

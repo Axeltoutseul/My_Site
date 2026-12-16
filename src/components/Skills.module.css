@@ -1,0 +1,11 @@
+.groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: 2.25rem 1.5rem;
+}
+
+.name {
+  margin-bottom: 0.625rem;
+  font-size: 1.125rem;
+  font-weight: 650;
+}

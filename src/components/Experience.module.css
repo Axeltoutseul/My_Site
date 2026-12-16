@@ -1,0 +1,38 @@
+.groups {
+  display: grid;
+  gap: 3.5rem;
+}
+
+.groupTitle {
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.entry {
+  display: grid;
+  gap: 0.25rem 2rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.period,
+.place {
+  color: var(--ink-soft);
+}
+
+.jobTitle {
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.place {
+  margin-bottom: 0.5rem;
+}
+
+@media (min-width: 40rem) {
+  .entry {
+    grid-template-columns: 11rem minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,5 @@
+.text {
+  display: grid;
+  gap: 1.25rem;
+  font-size: 1.1875rem;
+}

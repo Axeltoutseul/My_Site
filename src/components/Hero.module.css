@@ -1,0 +1,65 @@
+.hero {
+  max-width: var(--page);
+  margin-inline: auto;
+  padding: clamp(4rem, 12vw, 9rem) var(--gutter) clamp(2.5rem, 6vw, 5rem);
+  /* Le lien du nom ramène tout en haut, malgré l'en-tête fixe. */
+  scroll-margin-top: 6rem;
+}
+
+.name {
+  margin-left: 0.5em;
+  font-size: clamp(3.25rem, 6vw, 8rem);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+
+.details {
+  display: grid;
+  gap: 1rem;
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+
+.job {
+  color: var(--ink-soft);
+  font-size: 1.125rem;
+}
+
+.tagline {
+  max-width: 32ch;
+  font-size: clamp(1.375rem, 2.6vw, 2rem);
+  line-height: 1.35;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+  margin-top: 2rem;
+}
+
+.primary {
+  padding: 0.75rem 1.375rem;
+  border-radius: 0.25rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.primary:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@media (min-width: 56rem) {
+  .details {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr);
+    gap: 3rem;
+  }
+
+  .job {
+    padding-top: 0.5rem;
+  }
+}
