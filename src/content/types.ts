@@ -38,6 +38,30 @@ export interface SiteContent {
     education: TimelineEntry[];
   };
   skills: { title: string; groups: { name: string; items: string[] }[] };
-  contact: { title: string; text: string };
+  contact: {
+    title: string;
+    text: string;
+    form: {
+      name: string;
+      email: string;
+      message: string;
+      submit: string;
+      sending: string;
+      success: string;
+      error: string;
+      /** Objet de l'e-mail reçu ; {name} est remplacé par le nom saisi. */
+      subject: string;
+      /** Texte avant l'adresse affichée sous le formulaire. */
+      orEmail: string;
+    };
+    mail: {
+      /** Objet pré-rempli quand on écrit depuis sa propre messagerie. */
+      subject: string;
+      /** Texte avant les liens Gmail / Outlook. */
+      openIn: string;
+      copy: string;
+      copied: string;
+    };
+  };
   footer: string;
 }

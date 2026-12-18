@@ -22,8 +22,8 @@ export const fr: SiteContent = {
   about: {
     title: 'À propos',
     paragraphs: [
-      'Anciennement étudiant à l’école 42, j’ai appris à découvrir de nouvelles notions par moi-même, reproduire le fonctionnement de nombreuses fonctions et commandes, gérer la mémoire d’un programme ou encore vérifier et manipuler du contenu de variables.',
-      'En dehors de 42, je sais aussi gérer des dictionnaires en Python, faire de l’orienté objet et j’accorde de l’importance à la clarté d’un site',
+      'Ancien étudiant à l’école 42, j’ai appris à découvrir de nouvelles notions par moi-même, reproduire le fonctionnement de nombreuses fonctions et commandes, gérer la mémoire d’un programme ou encore vérifier et manipuler du contenu de variables.',
+      'En dehors de 42, je sais aussi gérer des dictionnaires en Python, faire de l’orienté objet et j’accorde une grande importance à la clarté d’un site. J’ai aussi un background dans l’administratif et dans la comptabilité.',
     ],
   },
   experience: {
@@ -44,7 +44,7 @@ export const fr: SiteContent = {
       },
       {
         period: 'Mai - Juin 2018',
-        title: 'Premier poste ou stage',
+        title: 'Stagiaire agent administratif',
         place: 'Lycée Flora Tristan, Noisy-le-Grand',
         description: 'Au sein de l’intendance, je me suis principalement occupé de trier des documents servant à contrôler le budget de l’école',
       },
@@ -95,6 +95,23 @@ export const fr: SiteContent = {
   contact: {
     title: 'Contact',
     text: 'Un projet, un poste ou une question ? Écrivez-moi.',
+    form: {
+      name: 'Nom',
+      email: 'E-mail',
+      message: 'Message',
+      submit: 'Envoyer',
+      sending: 'Envoi…',
+      success: 'Merci, votre message est envoyé. Je vous réponds rapidement.',
+      error: 'L’envoi a échoué. Réessayez, ou écrivez-moi directement à l’adresse ci-dessous.',
+      subject: 'Message du site de {name}',
+      orEmail: 'Ou depuis votre messagerie :',
+    },
+    mail: {
+      subject: 'Contact depuis votre site',
+      openIn: 'Ouvrir dans',
+      copy: 'Copier l’adresse',
+      copied: 'Adresse copiée',
+    },
   },
   footer: 'Tous droits réservés.',
 };

@@ -27,6 +27,12 @@ Si une rubrique manque dans une langue, `npm run build` le signale.
 - **Ajouter un CV** : déposer `cv.pdf` dans `public/`, puis mettre `cvUrl: 'cv.pdf'` dans `profile.ts`.
 - **Titre avant chargement** : `index.html` contient aussi un titre et une description, lus par certains moteurs et réseaux sociaux.
 
+## Formulaire de contact
+
+Les messages du formulaire arrivent par e-mail à l'adresse de `profile.ts`, via le service gratuit [FormSubmit](https://formsubmit.co) (aucun compte ni serveur à gérer).
+
+**Activation, une seule fois** : après la mise en ligne, envoyer un premier message depuis le formulaire. FormSubmit envoie alors un e-mail « Confirm your email » à cette adresse ; cliquer sur le lien. Les messages suivants arrivent directement. Si l'adresse change dans `profile.ts`, refaire cette activation.
+
 ## Modifier les couleurs
 
 Les couleurs claires et sombres sont au début de `src/styles/global.css`.
